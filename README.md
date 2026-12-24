@@ -1,20 +1,14 @@
-# Paultursuru Gitbar
+# GitBar tap
 
-## How do I install packages?
+Homebrew tap for [GitBar](https://github.com/paultursuru/gitbar), an xbar plugin and CLI to follow GitHub pull requests and branches from the menu bar.
 
-`brew install paultursuru/gitbar/<package>`
-
-You can also run `brew tap paultursuru/gitbar` and then install by name.
-If a formula and a cask share a name, use `brew install --cask` to select the cask.
-
-Or, in a `brew bundle` `Brewfile`:
-
-```ruby
-tap "paultursuru/gitbar"
-brew "<formula>"
-cask "<cask>"
+```
+brew install --cask xbar
+brew install paultursuru/gitbar/gitbar
+gitbar install
+gitbar repo add owner/name
 ```
 
-## Documentation
+Use the full name `paultursuru/gitbar/gitbar` the first time: Homebrew ignores formulae from third-party taps until you trust them, and installing by full name trusts this one.
 
-`brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
+Update with `brew update && brew upgrade gitbar`.
