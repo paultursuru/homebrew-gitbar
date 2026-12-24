@@ -1,8 +1,8 @@
 class Gitbar < Formula
   desc "Follow GitHub pull requests and branches from the menu bar"
   homepage "https://github.com/paultursuru/gitbar"
-  url "https://github.com/paultursuru/gitbar/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "b918beb60c4c6f31701fe555383a18c83908cf2ca43b6403d0496943cd7a3196"
+  url "https://github.com/paultursuru/gitbar/archive/refs/tags/v1.0.1.tar.gz"
+  sha256 "18b46adf71b7e43a0308d87d505a0f335089206e3caeb136846c2b927aa7da47"
   license "MIT"
   head "https://github.com/paultursuru/gitbar.git", branch: "main"
 
